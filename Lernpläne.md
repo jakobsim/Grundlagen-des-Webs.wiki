@@ -6,13 +6,19 @@
 
 ###  07.11.2019: Abgabe Meilenstein 1 -> Videopräsentation
 
+* Konzeption eines Webservice
+* Einbindung eines externen Web Service, der zur Anwendungslogik beiträgt
+* ggfs. Iteration des Domänenmodells
 
+### 12.12.2019: Abgabe Meilenstein 2 -> Videopräsentation
 
-### 12.12.2019: Abgabe Meilenstein 2
-
-
+* Implementierung des Dienstes
+* Entwicklung eines usecase, der den Nutzen des Dienstes für einen Dienstnutzer deutlich macht. Vorführung über einen 
+  universellen REST Client.
+* Deployment des Dienstes
+* ggfs. Iteration von Artefakten der vorherigen Phasen
  
-### 23.01.2020: Abgabe Meilenstein 3
+### 23.01.2020: Abgabe Meilenstein 3 -> Präsenztermin
 
 
 
