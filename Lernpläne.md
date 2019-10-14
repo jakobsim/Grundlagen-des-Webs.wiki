@@ -1,7 +1,7 @@
-Erstellung Lernplan
-Einarbeitung in NodeJS
-Einarbeitung in Git und GitHub
-Ideen für Projekt entwickeln
+* Erstellung Lernplan
+* Einarbeitung in NodeJS
+* Einarbeitung in Git und GitHub
+* Ideen für Projekt entwickeln
 
 * 07.11.2019: Abgabe Meilenstein 1
 
@@ -10,7 +10,7 @@ Ideen für Projekt entwickeln
 * 12.12.2019: Abgabe Meilenstein 2
 
 
- 
+*  
 * 23.01.2020: Abgabe Meilenstein 3
 
 
