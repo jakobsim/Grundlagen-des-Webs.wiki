@@ -2,8 +2,9 @@
 * Einarbeitung in NodeJS
 * Einarbeitung in Git und GitHub
 * Ideen für Projekt entwickeln
+* Entwicklung von Domänenmodellen
 
-###  07.11.2019: Abgabe Meilenstein 1
+###  07.11.2019: Abgabe Meilenstein 1 -> Videopräsentation
 
 
 
