@@ -3,16 +3,16 @@
 * Einarbeitung in Git und GitHub
 * Ideen für Projekt entwickeln
 
-* 07.11.2019: Abgabe Meilenstein 1
+###  07.11.2019: Abgabe Meilenstein 1
 
 
 
-* 12.12.2019: Abgabe Meilenstein 2
+### 12.12.2019: Abgabe Meilenstein 2
 
 
-*  
-* 23.01.2020: Abgabe Meilenstein 3
+ 
+### 23.01.2020: Abgabe Meilenstein 3
 
 
 
-* 03.02.2020 - 05.02.2020: Projektpräsentationen; ggfs. mündliche Prüfungen zum Seminarteil
+### 03.02.2020 - 05.02.2020: Projektpräsentationen; ggfs. mündliche Prüfungen zum Seminarteil
