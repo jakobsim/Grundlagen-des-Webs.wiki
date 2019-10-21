@@ -1,7 +1,15 @@
 * Erstellung Lernplan
 * Einarbeitung in NodeJS
+
+Verwendung der Beispiele des Aufgabenblatts zum Lösen der Aufgaben.
+
 * Einarbeitung in Git und GitHub
+Erstellung des GitHub Repositorys
+Erstellung von Wiki beträge
+
 * Ideen für Projekt entwickeln
+
+
 * Entwicklung von Domänenmodellen
 
 ###  07.11.2019: Abgabe Meilenstein 1 -> Videopräsentation
