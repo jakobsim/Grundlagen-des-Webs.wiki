@@ -4,11 +4,14 @@
 Verwendung der Beispiele des Aufgabenblatts zum Lösen der Aufgaben.
 
 * Einarbeitung in Git und GitHub
+
+Gemeinsames Repository mit Code der Aufgabenblättern 
 Erstellung des GitHub Repositorys
 Erstellung von Wiki beträge
 
 * Ideen für Projekt entwickeln
 
+System zur Ausgabe von Börsenkursen und Wetter
 
 * Entwicklung von Domänenmodellen
 
